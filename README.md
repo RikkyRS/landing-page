@@ -1,16 +1,26 @@
 # Landing Page
 
-Projeto de landing page desenvolvido como parte do currículo 
+Projeto de landing page desenvolvido como parte do currículo
 The Odin Project — Foundations.
 
+## 🔗 Demo
+
+[Ver projeto ao vivo](https://rikkyers.github.io/landing-page)
+
 ## Tecnologias
+
 - HTML5
 - CSS3
 - Flexbox
 
-## Objetivo
-Reproduzir um design fornecido utilizando HTML e CSS com Flexbox,
-praticando posicionamento, layout e estilização.
+## O que foi praticado
+
+- Layout com Flexbox
+- Seções: Header, Hero, Cards, Quote, CTA e Footer
+- Cores e tipografia a partir de um design fornecido
+- Semântica HTML (blockquote, cite)
+- Deploy com GitHub Pages
 
 ## Status
-🔄 Em desenvolvimento
+
+✅ Concluído
